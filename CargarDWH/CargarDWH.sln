@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "CargarDWH", "CargarDWH\CargarDWH.dtproj", "{0DA48108-27DE-B0A9-A6E8-7F8310AA9097}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DA48108-27DE-B0A9-A6E8-7F8310AA9097}.Development|Default.ActiveCfg = Development
+		{0DA48108-27DE-B0A9-A6E8-7F8310AA9097}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FFDCDF8-F8D8-4ACE-A7D8-29EC4B1F4003}
+	EndGlobalSection
+EndGlobal
